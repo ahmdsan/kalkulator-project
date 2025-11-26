@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: arial, sans-serif,;
+    background: #fff;
+}
+
+.kalkulator {
+    width: 340px;
+    border: 2px solid wheat;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.401);
+    border-radius: 20px;
+    margin: auto;
+    box-sizing: border-box;
+    margin-top: 5%;
+}
+
+.tampilan {
+    width: 75%;
+    background: gainsboro;
+    border: none;
+    transition: 0.5s;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 15px;
+
+}
+
+table {
+    width: 10%;
+    border-collapse: collapse;
+    margin: auto;
+    text-align: center;
+    height: 50%;
+}
+
+td {
+    padding: 10px;
+}
+
+.nama-kamu {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: gray;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.tombol-angka {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: white;
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #ddd;
+
+}
+
+.tombol-operator {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: aqua;
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3;
+    font-weight: bold;
+    width: 50px;
+    height: 50px;
+}
+
+.tombol-sama-dengan {
+    padding: 15px;
+    border-radius: 8px;
+    background-color: red;
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.3;
+    width: 50px;
+    height: 50px;
+}
+
+.tombol-reset {
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+    padding: 15px;
+    margin-bottom: 5px;
+    border-radius: 15px;
+    background-color: gray;
+    color: #fff;
+    font-size: large;
+    width: 50px;
+    height: 50px;
+}
+
+button:hover{
+    background-color: rgba(255, 166, 0, 0.683);;
+}
+
